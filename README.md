@@ -8,7 +8,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Master+Java+and+Spring+Boot;Build+reliable+distributed+systems;Integrate+LLMs+with+RAG+and+safe+tools;Learn.+Build.+Test.+Deploy.+Repeat." alt="Animated AI-integrated backend engineering mission" />
 
-![START: 01 Dec 2026](https://img.shields.io/badge/START-01%20Dec%202026-2563EB?style=for-the-badge) ![FINISH: 31 Jan 2027](https://img.shields.io/badge/FINISH-31%20Jan%202027-0D9488?style=for-the-badge) ![LEARNING: 60 DAYS](https://img.shields.io/badge/LEARNING-60%20DAYS-7C3AED?style=for-the-badge) ![BUFFER: 2 DAYS](https://img.shields.io/badge/BUFFER-2%20DAYS-D97706?style=for-the-badge)
+![START: 01 Jan 2027](https://img.shields.io/badge/START-01%20Jan%202027-2563EB?style=for-the-badge) ![FINISH: 03 Mar 2027](https://img.shields.io/badge/FINISH-03%20Mar%202027-0D9488?style=for-the-badge) ![LEARNING: 60 DAYS](https://img.shields.io/badge/LEARNING-60%20DAYS-7C3AED?style=for-the-badge) ![BUFFER: 2 DAYS](https://img.shields.io/badge/BUFFER-2%20DAYS-D97706?style=for-the-badge)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Abhishek--09--Tomar-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abhishek-09-Tomar)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Abhishek_Tomar_99/)
@@ -80,17 +80,17 @@ This sprint follows the updated **AI-Integrated Backend Engineer — 60-Day Comm
 
 ## 🗺️ 03 / The 60-day roadmap
 
-**Start:** Tuesday, 01 December 2026 · **Day 60:** Friday, 29 January 2027 · **Final date:** Sunday, 31 January 2027.
+**Start:** Friday, 01 January 2027 · **Day 60:** Monday, 01 March 2027 · **Final date:** Wednesday, 03 March 2027.
 
 The window is **62 calendar days inclusive**: 60 curriculum days plus two reserved review/catch-up days. Dates below are planned; if a learning unit slips, the deliverable remains the completion criterion.
 
 ```mermaid
 flowchart TD
-    A["01–07 · Foundations<br/>Dec 01–07"] --> B["08–20 · Spring & database<br/>Dec 08–20"]
-    B --> C["21–30 · Ledger & deployment<br/>Dec 21–30"]
-    C --> D["31–48 · Distributed reliability<br/>Dec 31–Jan 17"]
-    D --> E["49–60 · Interview & portfolio<br/>Jan 18–29"]
-    E --> F["Jan 30–31 · Buffer & final audit"]
+    A["01–07 · Foundations<br/>Jan 01–07"] --> B["08–20 · Spring & database<br/>Jan 08–20"]
+    B --> C["21–30 · Ledger & deployment<br/>Jan 21–30"]
+    C --> D["31–48 · Distributed reliability<br/>Jan 31–Feb 17"]
+    D --> E["49–60 · Interview & portfolio<br/>Feb 18–Mar 01"]
+    E --> F["Mar 02–03 · Buffer & final audit"]
     classDef blue fill:#1d4ed8,stroke:#60a5fa,color:#fff
     classDef green fill:#047857,stroke:#34d399,color:#fff
     classDef purple fill:#6d28d9,stroke:#a78bfa,color:#fff
@@ -106,43 +106,43 @@ flowchart TD
 
 |               Phase                | Dates           | Days | Target output                                                             |
 | :--------------------------------: | --------------- | :--: | ------------------------------------------------------------------------- |
-|    🟦 **1 · Foundation sprint**    | 01 Dec – 07 Dec |  7   | Money object, concurrency exercise, SQL, runbooks and design exercises    |
-|    🟩 **2 · Spring & database**    | 08 Dec – 20 Dec |  13  | Tested, tenant-aware REST API with PostgreSQL and CI                      |
-|   🟧 **3 · Ledger & deployment**   | 21 Dec – 30 Dec |  10  | Correct ledger, staging deployment and v1.0 release                       |
-| 🟪 **4 · Distributed reliability** | 31 Dec – 17 Jan |  18  | Event-driven reliability, observability, security and production evidence |
-|  🟦 **5 · Interview & portfolio**  | 18 Jan – 29 Jan |  12  | Six LLD exercises, three HLD designs, two mocks and portfolio audit       |
-|      🏁 **Buffer & closure**       | 30–31 Jan       |  2   | Catch-up, final regression and release/portfolio review                   |
+|    🟦 **1 · Foundation sprint**    | 01 Jan – 07 Jan |  7   | Money object, concurrency exercise, SQL, runbooks and design exercises    |
+|    🟩 **2 · Spring & database**    | 08 Jan – 20 Jan |  13  | Tested, tenant-aware REST API with PostgreSQL and CI                      |
+|   🟧 **3 · Ledger & deployment**   | 21 Jan – 30 Jan |  10  | Correct ledger, staging deployment and v1.0 release                       |
+| 🟪 **4 · Distributed reliability** | 31 Jan – 17 Feb |  18  | Event-driven reliability, observability, security and production evidence |
+|  🟦 **5 · Interview & portfolio**  | 18 Feb – 01 Mar |  12  | Six LLD exercises, three HLD designs, two mocks and portfolio audit       |
+|      🏁 **Buffer & closure**       | 02–03 Mar       |  2   | Catch-up, final regression and release/portfolio review                   |
 
 ### 📆 Daily execution checklist
 
 Expand each phase for the core checklist. Check a day only when its artifact is implemented, tested or documented. The parallel [AI checklist](#ai-track) has its own completion state and evidence requirement.
 
 <details>
-<summary><strong>🟦 PHASE 01 — FOUNDATION SPRINT | 01 Dec – 07 Dec | 7 days</strong></summary>
+<summary><strong>🟦 PHASE 01 — FOUNDATION SPRINT | 01 Jan – 07 Jan | 7 days</strong></summary>
 
 ![PHASE: 01](https://img.shields.io/badge/PHASE-01-2563EB?style=for-the-badge)
 
 **Focus:** Java, concurrency, SQL, Linux, networking and design.
 
-- [ ] **Day 01 · 01 Dec 2026 — Java 21 fundamentals**
+- [ ] **Day 01 · 01 Jan 2027 — Java 21 fundamentals**
   - 📘 Learn: Records, sealed classes, generics, equals/hashCode, collections.
   - 🛠️ Deliver: Implement immutable Money value object with tests.
-- [ ] **Day 02 · 02 Dec 2026 — Concurrency**
+- [ ] **Day 02 · 02 Jan 2027 — Concurrency**
   - 📘 Learn: volatile vs atomicity, locks, executor, virtual threads.
   - 🛠️ Deliver: Implement bounded producer-consumer queue; reproduce/fix deadlock.
-- [ ] **Day 03 · 03 Dec 2026 — Advanced PostgreSQL**
+- [ ] **Day 03 · 03 Jan 2027 — Advanced PostgreSQL**
   - 📘 Learn: CTEs, windows, isolation, indexes, EXPLAIN.
   - 🛠️ Deliver: Write 10 SQL queries and compare query plans.
-- [ ] **Day 04 · 04 Dec 2026 — Linux and OS**
+- [ ] **Day 04 · 04 Jan 2027 — Linux and OS**
   - 📘 Learn: processes, file descriptors, signals, memory, ss, lsof.
   - 🛠️ Deliver: Diagnose a process holding a port; write runbook.
-- [ ] **Day 05 · 05 Dec 2026 — Networking**
+- [ ] **Day 05 · 05 Jan 2027 — Networking**
   - 📘 Learn: DNS, TCP, TLS, HTTP versions, proxies.
   - 🛠️ Deliver: Trace an HTTP request through reverse proxy with curl.
-- [ ] **Day 06 · 06 Dec 2026 — System design**
+- [ ] **Day 06 · 06 Jan 2027 — System design**
   - 📘 Learn: queues, consistency, caching, sharding, capacity.
   - 🛠️ Deliver: Draw a URL shortener with bottlenecks and tradeoffs.
-- [ ] **Day 07 · 07 Dec 2026 — LLD and Python refresh**
+- [ ] **Day 07 · 07 Jan 2027 — LLD and Python refresh**
   - 📘 Learn: SOLID, patterns, Python requests/asyncio.
   - 🛠️ Deliver: Implement parking lot in Java and a Python API smoke test.
 
@@ -151,49 +151,49 @@ Expand each phase for the core checklist. Check a day only when its artifact is 
 </details>
 
 <details>
-<summary><strong>🟩 PHASE 02 — SPRING & DATABASE | 08 Dec – 20 Dec | 13 days</strong></summary>
+<summary><strong>🟩 PHASE 02 — SPRING & DATABASE | 08 Jan – 20 Jan | 13 days</strong></summary>
 
 ![PHASE: 02](https://img.shields.io/badge/PHASE-02-16A34A?style=for-the-badge)
 
 **Focus:** Production REST service, persistence, auth and testing.
 
-- [ ] **Day 08 · 08 Dec 2026 — Spring Boot skeleton**
+- [ ] **Day 08 · 08 Jan 2027 — Spring Boot skeleton**
   - 📘 Learn: Maven, profiles, auto-config, actuator.
   - 🛠️ Deliver: Create task API skeleton, health endpoint and README.
-- [ ] **Day 09 · 09 Dec 2026 — REST contracts**
+- [ ] **Day 09 · 09 Jan 2027 — REST contracts**
   - 📘 Learn: DTOs, records, HTTP semantics, errors.
   - 🛠️ Deliver: Design CRUD endpoints, consistent validation and errors.
-- [ ] **Day 10 · 10 Dec 2026 — Dependency injection**
+- [ ] **Day 10 · 10 Jan 2027 — Dependency injection**
   - 📘 Learn: bean scopes, lifecycle, constructor injection.
   - 🛠️ Deliver: Refactor service for mocking and testability.
-- [ ] **Day 11 · 11 Dec 2026 — Validation & paging**
+- [ ] **Day 11 · 11 Jan 2027 — Validation & paging**
   - 📘 Learn: Bean Validation, sorting, pagination.
   - 🛠️ Deliver: Add request validation and safe pagination.
-- [ ] **Day 12 · 12 Dec 2026 — API documentation**
+- [ ] **Day 12 · 12 Jan 2027 — API documentation**
   - 📘 Learn: OpenAPI, versioning, idempotent HTTP.
   - 🛠️ Deliver: Publish OpenAPI; run curl contract checks.
-- [ ] **Day 13 · 13 Dec 2026 — JPA model**
+- [ ] **Day 13 · 13 Jan 2027 — JPA model**
   - 📘 Learn: entities, transactions, dirty checking.
   - 🛠️ Deliver: Map tenant/task/audit entities with constraints.
-- [ ] **Day 14 · 14 Dec 2026 — Hibernate performance**
+- [ ] **Day 14 · 14 Jan 2027 — Hibernate performance**
   - 📘 Learn: N+1, fetch strategies, batching.
   - 🛠️ Deliver: Reproduce N+1 and fix with query verification.
-- [ ] **Day 15 · 15 Dec 2026 — SQL indexing**
+- [ ] **Day 15 · 15 Jan 2027 — SQL indexing**
   - 📘 Learn: composite indexes, selectivity, query plans.
   - 🛠️ Deliver: Seed realistic data and benchmark 3 queries.
-- [ ] **Day 16 · 16 Dec 2026 — Migrations**
+- [ ] **Day 16 · 16 Jan 2027 — Migrations**
   - 📘 Learn: Flyway, schema evolution, rollback strategy.
   - 🛠️ Deliver: Create repeatable startup migration test.
-- [ ] **Day 17 · 17 Dec 2026 — Connection pools**
+- [ ] **Day 17 · 17 Jan 2027 — Connection pools**
   - 📘 Learn: HikariCP, timeout, limits, slow queries.
   - 🛠️ Deliver: Tune pool under bounded load with observations.
-- [ ] **Day 18 · 18 Dec 2026 — Authentication**
+- [ ] **Day 18 · 18 Jan 2027 — Authentication**
   - 📘 Learn: password hashing, JWT validation, refresh rotation.
   - 🛠️ Deliver: Implement login, expiry and revoked refresh flow.
-- [ ] **Day 19 · 19 Dec 2026 — Authorization**
+- [ ] **Day 19 · 19 Jan 2027 — Authorization**
   - 📘 Learn: RBAC, tenant isolation, ownership.
   - 🛠️ Deliver: Prove tenant A cannot read tenant B data.
-- [ ] **Day 20 · 20 Dec 2026 — Testing pyramid**
+- [ ] **Day 20 · 20 Jan 2027 — Testing pyramid**
   - 📘 Learn: JUnit, Mockito, MockMvc, Testcontainers.
   - 🛠️ Deliver: Run unit + Postgres integration tests in CI.
 
@@ -202,40 +202,40 @@ Expand each phase for the core checklist. Check a day only when its artifact is 
 </details>
 
 <details>
-<summary><strong>🟧 PHASE 03 — LEDGER & DEPLOYMENT | 21 Dec – 30 Dec | 10 days</strong></summary>
+<summary><strong>🟧 PHASE 03 — LEDGER & DEPLOYMENT | 21 Jan – 30 Jan | 10 days</strong></summary>
 
 ![PHASE: 03](https://img.shields.io/badge/PHASE-03-D97706?style=for-the-badge)
 
 **Focus:** Correct money movement, contention, cache and release.
 
-- [ ] **Day 21 · 21 Dec 2026 — Ledger schema**
+- [ ] **Day 21 · 21 Jan 2027 — Ledger schema**
   - 📘 Learn: double-entry invariants, decimal precision.
   - 🛠️ Deliver: Build immutable journal, entries and balance query.
-- [ ] **Day 22 · 22 Dec 2026 — Atomic transfers**
+- [ ] **Day 22 · 22 Jan 2027 — Atomic transfers**
   - 📘 Learn: DB transactions, balances, rollback.
   - 🛠️ Deliver: Transfer funds atomically; prove sum(entries)=0.
-- [ ] **Day 23 · 23 Dec 2026 — Concurrency correctness**
+- [ ] **Day 23 · 23 Jan 2027 — Concurrency correctness**
   - 📘 Learn: row locking, deterministic ordering.
   - 🛠️ Deliver: Hammer shared wallet; confirm no negative balances.
-- [ ] **Day 24 · 24 Dec 2026 — Idempotent transfers**
+- [ ] **Day 24 · 24 Jan 2027 — Idempotent transfers**
   - 📘 Learn: unique keys, payload fingerprints, DB persistence.
   - 🛠️ Deliver: Retry identical transfer; return same outcome.
-- [ ] **Day 25 · 25 Dec 2026 — Failure recovery**
+- [ ] **Day 25 · 25 Jan 2027 — Failure recovery**
   - 📘 Learn: timeouts, unknown outcomes, reconciliation.
   - 🛠️ Deliver: Simulate request timeout after commit and safely retry.
-- [ ] **Day 26 · 26 Dec 2026 — Redis use cases**
+- [ ] **Day 26 · 26 Jan 2027 — Redis use cases**
   - 📘 Learn: cache-aside, TTL, invalidation.
   - 🛠️ Deliver: Cache non-authoritative reads and invalidate appropriately.
-- [ ] **Day 27 · 27 Dec 2026 — Rate limiting**
+- [ ] **Day 27 · 27 Jan 2027 — Rate limiting**
   - 📘 Learn: token buckets, Redis Lua, fairness.
   - 🛠️ Deliver: Implement limits; verify bursts and expiry.
-- [ ] **Day 28 · 28 Dec 2026 — Performance**
+- [ ] **Day 28 · 28 Jan 2027 — Performance**
   - 📘 Learn: load profiles, p95/p99, bottlenecks.
   - 🛠️ Deliver: Run k6 steady load; publish baseline and methodology.
-- [ ] **Day 29 · 29 Dec 2026 — Containers & TLS**
+- [ ] **Day 29 · 29 Jan 2027 — Containers & TLS**
   - 📘 Learn: multi-stage Docker, Compose, secrets, reverse proxy.
   - 🛠️ Deliver: Deploy staging with HTTPS and health checks.
-- [ ] **Day 30 · 30 Dec 2026 — Release v1**
+- [ ] **Day 30 · 30 Jan 2027 — Release v1**
   - 📘 Learn: CI, rollback, budget, portfolio.
   - 🛠️ Deliver: Tag v1.0, publish reproducible demo and resume evidence.
 
@@ -244,64 +244,64 @@ Expand each phase for the core checklist. Check a day only when its artifact is 
 </details>
 
 <details>
-<summary><strong>🟪 PHASE 04 — DISTRIBUTED RELIABILITY | 31 Dec – 17 Jan | 18 days</strong></summary>
+<summary><strong>🟪 PHASE 04 — DISTRIBUTED RELIABILITY | 31 Jan – 17 Feb | 18 days</strong></summary>
 
 ![PHASE: 04](https://img.shields.io/badge/PHASE-04-7C3AED?style=for-the-badge)
 
 **Focus:** Kafka, outbox, observability, debugging and chaos.
 
-- [ ] **Day 31 · 31 Dec 2026 — Kafka fundamentals**
+- [ ] **Day 31 · 31 Jan 2027 — Kafka fundamentals**
   - 📘 Learn: topics, partitions, offsets, consumer groups.
   - 🛠️ Deliver: Consume notification event in separate worker.
-- [ ] **Day 32 · 01 Jan 2027 — Outbox schema**
+- [ ] **Day 32 · 01 Feb 2027 — Outbox schema**
   - 📘 Learn: transactional event persistence.
   - 🛠️ Deliver: Write transfer + outbox record in same DB transaction.
-- [ ] **Day 33 · 02 Jan 2027 — Outbox publisher**
+- [ ] **Day 33 · 02 Feb 2027 — Outbox publisher**
   - 📘 Learn: polling or CDC, retry, duplicates.
   - 🛠️ Deliver: Publish pending events; recover after crash.
-- [ ] **Day 34 · 03 Jan 2027 — Consumer correctness**
+- [ ] **Day 34 · 03 Feb 2027 — Consumer correctness**
   - 📘 Learn: at-least-once delivery, deduplication.
   - 🛠️ Deliver: Ensure duplicate event does not duplicate notification.
-- [ ] **Day 35 · 04 Jan 2027 — Retries & DLT**
+- [ ] **Day 35 · 04 Feb 2027 — Retries & DLT**
   - 📘 Learn: poison messages, backoff, replay.
   - 🛠️ Deliver: Route poison message to DLT and replay intentionally.
-- [ ] **Day 36 · 05 Jan 2027 — Event contracts**
+- [ ] **Day 36 · 05 Feb 2027 — Event contracts**
   - 📘 Learn: schema evolution, correlation IDs.
   - 🛠️ Deliver: Version event schema and test backwards compatibility.
-- [ ] **Day 37 · 06 Jan 2027 — Event-driven integration**
+- [ ] **Day 37 · 06 Feb 2027 — Event-driven integration**
   - 📘 Learn: eventual consistency, ordering.
   - 🛠️ Deliver: Demonstrate event lag without corrupting ledger.
-- [ ] **Day 38 · 07 Jan 2027 — Metrics**
+- [ ] **Day 38 · 07 Feb 2027 — Metrics**
   - 📘 Learn: Micrometer, Prometheus, RED metrics.
   - 🛠️ Deliver: Expose rate, errors, duration and database pool metrics.
-- [ ] **Day 39 · 08 Jan 2027 — Dashboards**
+- [ ] **Day 39 · 08 Feb 2027 — Dashboards**
   - 📘 Learn: Grafana, p95/p99, SLOs.
   - 🛠️ Deliver: Create latency/error/saturation dashboard.
-- [ ] **Day 40 · 09 Jan 2027 — Logging & traces**
+- [ ] **Day 40 · 09 Feb 2027 — Logging & traces**
   - 📘 Learn: structured logs, MDC, trace correlation.
   - 🛠️ Deliver: Follow one request across HTTP, DB and Kafka.
-- [ ] **Day 41 · 10 Jan 2027 — Memory debugging**
+- [ ] **Day 41 · 10 Feb 2027 — Memory debugging**
   - 📘 Learn: heap dump, GC, MAT/VisualVM.
   - 🛠️ Deliver: Reproduce memory retention and document root cause.
-- [ ] **Day 42 · 11 Jan 2027 — Thread debugging**
+- [ ] **Day 42 · 11 Feb 2027 — Thread debugging**
   - 📘 Learn: jcmd, thread dumps, deadlocks.
   - 🛠️ Deliver: Capture deadlock and remediate with proof.
-- [ ] **Day 43 · 12 Jan 2027 — Fault injection**
+- [ ] **Day 43 · 12 Feb 2027 — Fault injection**
   - 📘 Learn: Redis unavailability and fallbacks.
   - 🛠️ Deliver: Kill Redis; preserve ledger correctness.
-- [ ] **Day 44 · 13 Jan 2027 — Kafka outage**
+- [ ] **Day 44 · 13 Feb 2027 — Kafka outage**
   - 📘 Learn: outbox persistence and catch-up.
   - 🛠️ Deliver: Stop Kafka during transfers, restore and drain outbox.
-- [ ] **Day 45 · 14 Jan 2027 — DB degradation**
+- [ ] **Day 45 · 14 Feb 2027 — DB degradation**
   - 📘 Learn: timeouts, retry policy, pool exhaustion.
   - 🛠️ Deliver: Prove controlled error handling under DB slowdown.
-- [ ] **Day 46 · 15 Jan 2027 — Large-table optimization**
+- [ ] **Day 46 · 15 Feb 2027 — Large-table optimization**
   - 📘 Learn: indexes, partitioning tradeoffs.
   - 🛠️ Deliver: Explain query plans before/after optimization.
-- [ ] **Day 47 · 16 Jan 2027 — Security hardening**
+- [ ] **Day 47 · 16 Feb 2027 — Security hardening**
   - 📘 Learn: secrets, OWASP APIs, input limits, audits.
   - 🛠️ Deliver: Run authorization regression and dependency scan.
-- [ ] **Day 48 · 17 Jan 2027 — Final production evidence**
+- [ ] **Day 48 · 17 Feb 2027 — Final production evidence**
   - 📘 Learn: chaos reports, load profile, RCA.
   - 🛠️ Deliver: Publish reproducible benchmark + incident report.
 
@@ -310,46 +310,46 @@ Expand each phase for the core checklist. Check a day only when its artifact is 
 </details>
 
 <details>
-<summary><strong>🟦 PHASE 05 — INTERVIEW & PORTFOLIO | 18 Jan – 29 Jan | 12 days</strong></summary>
+<summary><strong>🟦 PHASE 05 — INTERVIEW & PORTFOLIO | 18 Feb – 01 Mar | 12 days</strong></summary>
 
 ![PHASE: 05](https://img.shields.io/badge/PHASE-05-0891B2?style=for-the-badge)
 
 **Focus:** LLD machine coding, HLD and evidence-backed interviews.
 
-- [ ] **Day 49 · 18 Jan 2027 — LLD: limiter**
+- [ ] **Day 49 · 18 Feb 2027 — LLD: limiter**
   - 📘 Learn: thread-safe token bucket and sliding window.
   - 🛠️ Deliver: Code limiter from blank file in 75 minutes.
-- [ ] **Day 50 · 19 Jan 2027 — LLD: booking**
+- [ ] **Day 50 · 19 Feb 2027 — LLD: booking**
   - 📘 Learn: seat reservation, expiry and contention.
   - 🛠️ Deliver: Code reservation flow with conflict tests.
-- [ ] **Day 51 · 20 Jan 2027 — LLD: expenses**
+- [ ] **Day 51 · 20 Feb 2027 — LLD: expenses**
   - 📘 Learn: split and debt minimization.
   - 🛠️ Deliver: Code Splitwise with edge-case tests.
-- [ ] **Day 52 · 21 Jan 2027 — LLD: cache**
+- [ ] **Day 52 · 21 Feb 2027 — LLD: cache**
   - 📘 Learn: LRU/LFU and concurrency.
   - 🛠️ Deliver: Code O(1) LRU with tests.
-- [ ] **Day 53 · 22 Jan 2027 — LLD: elevators**
+- [ ] **Day 53 · 22 Feb 2027 — LLD: elevators**
   - 📘 Learn: scheduling/state transitions.
   - 🛠️ Deliver: Code elevator state machine and tests.
-- [ ] **Day 54 · 23 Jan 2027 — LLD: pub-sub**
+- [ ] **Day 54 · 23 Feb 2027 — LLD: pub-sub**
   - 📘 Learn: topics, consumers, delivery.
   - 🛠️ Deliver: Code in-memory pub-sub with shutdown tests.
-- [ ] **Day 55 · 24 Jan 2027 — HLD: URL shortener**
+- [ ] **Day 55 · 24 Feb 2027 — HLD: URL shortener**
   - 📘 Learn: keys, storage, cache, scale.
   - 🛠️ Deliver: Present capacity estimates and failure analysis.
-- [ ] **Day 56 · 25 Jan 2027 — HLD: messaging**
+- [ ] **Day 56 · 25 Feb 2027 — HLD: messaging**
   - 📘 Learn: ordering, fanout, delivery semantics.
   - 🛠️ Deliver: Design notification/chat service tradeoffs.
-- [ ] **Day 57 · 26 Jan 2027 — HLD: location**
+- [ ] **Day 57 · 26 Feb 2027 — HLD: location**
   - 📘 Learn: geospatial indexing and freshness.
   - 🛠️ Deliver: Design nearby-drivers service under constraints.
-- [ ] **Day 58 · 27 Jan 2027 — Mock interview I**
+- [ ] **Day 58 · 27 Feb 2027 — Mock interview I**
   - 📘 Learn: DSA + SQL + coding.
   - 🛠️ Deliver: Complete timed interview and write gap analysis.
-- [ ] **Day 59 · 28 Jan 2027 — Mock interview II**
+- [ ] **Day 59 · 28 Feb 2027 — Mock interview II**
   - 📘 Learn: system design + incident debugging.
   - 🛠️ Deliver: Present whiteboard and defend tradeoffs.
-- [ ] **Day 60 · 29 Jan 2027 — Portfolio audit**
+- [ ] **Day 60 · 01 Mar 2027 — Portfolio audit**
   - 📘 Learn: resume claims, demo, docs and next 90 days.
   - 🛠️ Deliver: Verify all numbers; ship final README and plan.
 
@@ -358,10 +358,10 @@ Expand each phase for the core checklist. Check a day only when its artifact is 
 </details>
 
 <details>
-<summary><strong>🏁 BUFFER & FINAL CLOSURE | 30–31 Jan 2027</strong></summary>
+<summary><strong>🏁 BUFFER & FINAL CLOSURE | 02–03 Mar 2027</strong></summary>
 
-- [ ] **30 Jan 2027 — Catch-up and regression:** finish pending core or AI units; rerun ledger, authorization, idempotency, outbox recovery, RAG isolation, tool policy and model-fallback tests; document unresolved failures.
-- [ ] **31 Jan 2027 — Final portfolio review:** verify README claims, demo, release tags, benchmarks, AI evaluation evidence and resume bullets; publish final sprint retrospective and next 90-day plan.
+- [ ] **02 Mar 2027 — Catch-up and regression:** finish pending core or AI units; rerun ledger, authorization, idempotency, outbox recovery, RAG isolation, tool policy and model-fallback tests; document unresolved failures.
+- [ ] **03 Mar 2027 — Final portfolio review:** verify README claims, demo, release tags, benchmarks, AI evaluation evidence and resume bullets; publish final sprint retrospective and next 90-day plan.
 
 These two days are an added scheduling buffer, not new numbered units in the original curriculum.
 
@@ -377,227 +377,227 @@ Add 30–60 minutes per learning day when feasible, or extend the schedule. Comp
 
 | Checkpoint      | AI evidence                                            |
 | --------------- | ------------------------------------------------------ |
-| Day 20 · 20 Dec | Fake-model tests in CI                                 |
-| Day 30 · 30 Dec | Read-only wallet help demo (real or explicitly mocked) |
-| Day 37 · 06 Jan | Authorized read-only tool calling                      |
-| Day 48 · 17 Jan | Evaluation report and failure drill                    |
-| Day 60 · 29 Jan | AI portfolio audit and tagged release                  |
+| Day 20 · 20 Jan | Fake-model tests in CI                                 |
+| Day 30 · 30 Jan | Read-only wallet help demo (real or explicitly mocked) |
+| Day 37 · 06 Feb | Authorized read-only tool calling                      |
+| Day 48 · 17 Feb | Evaluation report and failure drill                    |
+| Day 60 · 01 Mar | AI portfolio audit and tagged release                  |
 
 <details>
-<summary><strong>🟦 AI PHASE 01 — FOUNDATION SPRINT | 01 Dec 2026 – 07 Dec 2026</strong></summary>
+<summary><strong>🟦 AI PHASE 01 — FOUNDATION SPRINT | 01 Jan 2027 – 07 Jan 2027</strong></summary>
 
 ![AI PHASE 1](https://img.shields.io/badge/AI%20PHASE-01-9333EA?style=for-the-badge)
 
-- [ ] **AI Day 01 · 01 Dec 2026 — AI workflow baseline**
+- [ ] **AI Day 01 · 01 Jan 2027 — AI workflow baseline**
   - 🤖 Activity: Ask a model to critique your Money object after writing it yourself; verify every suggestion with javac and JUnit.
   - 🧾 Proof: Record one accepted and one rejected suggestion with evidence.
-- [ ] **AI Day 02 · 02 Dec 2026 — Concurrency pair programming**
+- [ ] **AI Day 02 · 02 Jan 2027 — Concurrency pair programming**
   - 🤖 Activity: Ask for interleavings and a minimal reproducible deadlock; inspect the proposed lock order yourself.
   - 🧾 Proof: Run a bounded stress test and document the actual thread dump.
-- [ ] **AI Day 03 · 03 Dec 2026 — AI-assisted SQL**
+- [ ] **AI Day 03 · 03 Jan 2027 — AI-assisted SQL**
   - 🤖 Activity: Generate alternative window queries on a synthetic schema; compare EXPLAIN ANALYZE and result sets.
   - 🧾 Proof: Show identical results and measured plans, not model guesses.
-- [ ] **AI Day 04 · 04 Dec 2026 — Log analysis**
+- [ ] **AI Day 04 · 04 Jan 2027 — Log analysis**
   - 🤖 Activity: Sanitize process logs; ask AI for three hypotheses ranked by evidence.
   - 🧾 Proof: Verify using ss/lsof/journalctl and write a confirmed RCA.
-- [ ] **AI Day 05 · 05 Dec 2026 — Network troubleshooting**
+- [ ] **AI Day 05 · 05 Jan 2027 — Network troubleshooting**
   - 🤖 Activity: Ask AI to propose a diagnostic tree for a failing TLS connection.
   - 🧾 Proof: Check curl verbose output and distinguish DNS, TCP and certificate errors.
-- [ ] **AI Day 06 · 06 Dec 2026 — Design critique**
+- [ ] **AI Day 06 · 06 Jan 2027 — Design critique**
   - 🤖 Activity: Use AI as an adversarial architecture reviewer for your URL shortener.
   - 🧾 Proof: Write two ADRs with explicit workload assumptions and alternatives.
-- [ ] **AI Day 07 · 07 Dec 2026 — Prompting and context**
+- [ ] **AI Day 07 · 07 Jan 2027 — Prompting and context**
   - 🤖 Activity: Practice task, context, constraints, examples and output contracts; have AI review your LLD without solving first.
   - 🧾 Proof: Compare two prompts against a fixed rubric; explain what improved.
 
 </details>
 
 <details>
-<summary><strong>🟩 AI PHASE 02 — SPRING & DATABASE | 08 Dec 2026 – 20 Dec 2026</strong></summary>
+<summary><strong>🟩 AI PHASE 02 — SPRING & DATABASE | 08 Jan 2027 – 20 Jan 2027</strong></summary>
 
 ![AI PHASE 2](https://img.shields.io/badge/AI%20PHASE-02-9333EA?style=for-the-badge)
 
-- [ ] **AI Day 08 · 08 Dec 2026 — LLM fundamentals**
+- [ ] **AI Day 08 · 08 Jan 2027 — LLM fundamentals**
   - 🤖 Activity: Study tokens, context window, sampling, hallucination and inference; run a small local model if hardware permits.
   - 🧾 Proof: Document model/version, latency and one incorrect response; otherwise use a mock.
-- [ ] **AI Day 09 · 09 Dec 2026 — Model API contract**
+- [ ] **AI Day 09 · 09 Jan 2027 — Model API contract**
   - 🤖 Activity: Design POST /ai/explain with bounded input and structured error responses; inspect Ollama chat request/response.
   - 🧾 Proof: Save an OpenAPI contract and a curl smoke test or recorded fixture.
-- [ ] **AI Day 10 · 10 Dec 2026 — Spring AI adapter**
+- [ ] **AI Day 10 · 10 Jan 2027 — Spring AI adapter**
   - 🤖 Activity: Introduce a ModelGateway interface and Spring AI ChatClient implementation using a compatible release train.
   - 🧾 Proof: Unit-test service with a fake gateway; model integration remains replaceable.
-- [ ] **AI Day 11 · 11 Dec 2026 — Structured outputs**
+- [ ] **AI Day 11 · 11 Jan 2027 — Structured outputs**
   - 🤖 Activity: Map model output to an Explanation record; validate enum, lengths and required fields.
   - 🧾 Proof: Test malformed JSON, refusal, extra fields and invalid business values.
-- [ ] **AI Day 12 · 12 Dec 2026 — Prompt registry**
+- [ ] **AI Day 12 · 12 Jan 2027 — Prompt registry**
   - 🤖 Activity: Version prompt templates alongside OpenAPI; separate trusted instructions from untrusted data.
   - 🧾 Proof: Commit a prompt version and regression fixtures for two variants.
-- [ ] **AI Day 13 · 13 Dec 2026 — Data boundaries**
+- [ ] **AI Day 13 · 13 Jan 2027 — Data boundaries**
   - 🤖 Activity: Create synthetic wallet support documents with tenant, document ID and version; keep account PII out.
   - 🧾 Proof: Write a data-flow diagram and classify every data field.
-- [ ] **AI Day 14 · 14 Dec 2026 — Embeddings**
+- [ ] **AI Day 14 · 14 Jan 2027 — Embeddings**
   - 🤖 Activity: Compare exact keyword retrieval with embedding similarity; understand vector dimension and model version.
   - 🧾 Proof: Create five queries, expected document IDs and a baseline retrieval score.
-- [ ] **AI Day 15 · 15 Dec 2026 — PostgreSQL vector search**
+- [ ] **AI Day 15 · 15 Jan 2027 — PostgreSQL vector search**
   - 🤖 Activity: Create a separate pgvector table; compare exact search and an optional HNSW index on synthetic data.
   - 🧾 Proof: Record recall@k and query plans; use tenant filters before results leave the service.
-- [ ] **AI Day 16 · 16 Dec 2026 — Document ingestion**
+- [ ] **AI Day 16 · 16 Jan 2027 — Document ingestion**
   - 🤖 Activity: Chunk public FAQ text, attach metadata, deduplicate by hash and version embedding migrations.
   - 🧾 Proof: Reingestion is idempotent and old versions are removable.
-- [ ] **AI Day 17 · 17 Dec 2026 — Model client resilience**
+- [ ] **AI Day 17 · 17 Jan 2027 — Model client resilience**
   - 🤖 Activity: Configure timeouts, bounded concurrency and backpressure around inference.
   - 🧾 Proof: Fake a slow provider; health and ordinary API traffic remain responsive.
-- [ ] **AI Day 18 · 18 Dec 2026 — AI identity and secrets**
+- [ ] **AI Day 18 · 18 Jan 2027 — AI identity and secrets**
   - 🤖 Activity: Use server-managed credentials and scoped application auth; never put provider keys in client JS.
   - 🧾 Proof: Unauthorized requests fail; CI checks synthetic secret patterns.
-- [ ] **AI Day 19 · 19 Dec 2026 — Tenant-safe RAG**
+- [ ] **AI Day 19 · 19 Jan 2027 — Tenant-safe RAG**
   - 🤖 Activity: Enforce authorization in retrieval and tool execution using authenticated tenant context.
   - 🧾 Proof: Cross-tenant search and citation tests return no foreign records.
-- [ ] **AI Day 20 · 20 Dec 2026 — AI testing pyramid**
+- [ ] **AI Day 20 · 20 Jan 2027 — AI testing pyramid**
   - 🤖 Activity: Add fixtures for timeouts, refusal, malformed JSON and injection; use fake model in CI.
   - 🧾 Proof: Deterministic unit/integration suite passes without internet.
 
 </details>
 
 <details>
-<summary><strong>🟧 AI PHASE 03 — LEDGER & DEPLOYMENT | 21 Dec 2026 – 30 Dec 2026</strong></summary>
+<summary><strong>🟧 AI PHASE 03 — LEDGER & DEPLOYMENT | 21 Jan 2027 – 30 Jan 2027</strong></summary>
 
 ![AI PHASE 3](https://img.shields.io/badge/AI%20PHASE-03-9333EA?style=for-the-badge)
 
-- [ ] **AI Day 21 · 21 Dec 2026 — AI boundary for fintech**
+- [ ] **AI Day 21 · 21 Jan 2027 — AI boundary for fintech**
   - 🤖 Activity: Design a read-only ledger explanation service. LLM never decides balance or authorizes transfers.
   - 🧾 Proof: Document trust boundary and verify no write-capable model tools exist.
-- [ ] **AI Day 22 · 22 Dec 2026 — Safe transaction explanation**
+- [ ] **AI Day 22 · 22 Jan 2027 — Safe transaction explanation**
   - 🤖 Activity: Format deterministic SQL-derived transaction facts and ask AI to explain them in plain language.
   - 🧾 Proof: All amounts and IDs come from verified facts; invalid output falls back to a template.
-- [ ] **AI Day 23 · 23 Dec 2026 — AI concurrency review**
+- [ ] **AI Day 23 · 23 Jan 2027 — AI concurrency review**
   - 🤖 Activity: Ask model to review transaction interleavings and identify lost updates; compare with actual tests.
   - 🧾 Proof: Run simultaneous transfers with AI service disabled; invariants still hold.
-- [ ] **AI Day 24 · 24 Dec 2026 — AI request deduplication**
+- [ ] **AI Day 24 · 24 Jan 2027 — AI request deduplication**
   - 🤖 Activity: Design a tenant-scoped cache key including prompt/model/document versions; separate it from transfer idempotency.
   - 🧾 Proof: Test no cross-tenant cache hit; retries never duplicate a ledger write.
-- [ ] **AI Day 25 · 25 Dec 2026 — Model outage fallback**
+- [ ] **AI Day 25 · 25 Jan 2027 — Model outage fallback**
   - 🤖 Activity: Simulate timeout and provider errors; return a clearly labeled deterministic explanation.
   - 🧾 Proof: Core ledger remains available, with no partial state change.
-- [ ] **AI Day 26 · 26 Dec 2026 — RAG endpoint**
+- [ ] **AI Day 26 · 26 Jan 2027 — RAG endpoint**
   - 🤖 Activity: Implement /ai/help with document retrieval, grounded context and document ID citations.
   - 🧾 Proof: Reject unsupported claims or return an abstention; only allowed IDs appear.
-- [ ] **AI Day 27 · 27 Dec 2026 — AI quotas**
+- [ ] **AI Day 27 · 27 Jan 2027 — AI quotas**
   - 🤖 Activity: Add per-tenant request and token budgets, maximum output and rate limiting.
   - 🧾 Proof: Exceed quota and verify controlled 429 or documented alternative.
-- [ ] **AI Day 28 · 28 Dec 2026 — AI performance baseline**
+- [ ] **AI Day 28 · 28 Jan 2027 — AI performance baseline**
   - 🤖 Activity: Measure time to first token, total latency, token counts and concurrency separately from ledger RPS.
   - 🧾 Proof: Report model/hardware and p50/p95; no fabricated benchmarks.
-- [ ] **AI Day 29 · 29 Dec 2026 — AI deployment boundary**
+- [ ] **AI Day 29 · 29 Jan 2027 — AI deployment boundary**
   - 🤖 Activity: Run model locally or in private network; expose only authenticated gateway; keep model port private.
   - 🧾 Proof: Docker config and threat model show no publicly exposed inference port.
-- [ ] **AI Day 30 · 30 Dec 2026 — AI release v1**
+- [ ] **AI Day 30 · 30 Jan 2027 — AI release v1**
   - 🤖 Activity: Demo wallet plus read-only AI help, or mock-backed demo if model unavailable.
   - 🧾 Proof: README lists real vs mocked features, privacy policy and reproducible steps.
 
 </details>
 
 <details>
-<summary><strong>🟪 AI PHASE 04 — DISTRIBUTED RELIABILITY | 31 Dec 2026 – 17 Jan 2027</strong></summary>
+<summary><strong>🟪 AI PHASE 04 — DISTRIBUTED RELIABILITY | 31 Jan 2027 – 17 Feb 2027</strong></summary>
 
 ![AI PHASE 4](https://img.shields.io/badge/AI%20PHASE-04-9333EA?style=for-the-badge)
 
-- [ ] **AI Day 31 · 31 Dec 2026 — Async AI workloads**
+- [ ] **AI Day 31 · 31 Jan 2027 — Async AI workloads**
   - 🤖 Activity: Design Kafka jobs for document indexing, not core money writes.
   - 🧾 Proof: Version job schema and handle duplicate job delivery.
-- [ ] **AI Day 32 · 01 Jan 2027 — AI indexing outbox**
+- [ ] **AI Day 32 · 01 Feb 2027 — AI indexing outbox**
   - 🤖 Activity: Record document updates and indexing intent in one transaction.
   - 🧾 Proof: Crash after commit and recover without losing indexing intent.
-- [ ] **AI Day 33 · 02 Jan 2027 — Indexing worker**
+- [ ] **AI Day 33 · 02 Feb 2027 — Indexing worker**
   - 🤖 Activity: Implement bounded batch worker with retry and embedding model metadata.
   - 🧾 Proof: Repeated work produces the same logical index state.
-- [ ] **AI Day 34 · 03 Jan 2027 — Stale document handling**
+- [ ] **AI Day 34 · 03 Feb 2027 — Stale document handling**
   - 🤖 Activity: Invalidate old chunks and scope retrieval to active versions.
   - 🧾 Proof: Search after update or delete excludes stale content.
-- [ ] **AI Day 35 · 04 Jan 2027 — Provider retry policy**
+- [ ] **AI Day 35 · 04 Feb 2027 — Provider retry policy**
   - 🤖 Activity: Classify 429, timeout, 5xx, invalid request and refusal; set bounded retry budget.
   - 🧾 Proof: Fake provider demonstrates no retry storm and dead-letter handling.
-- [ ] **AI Day 36 · 05 Jan 2027 — Prompt and model versions**
+- [ ] **AI Day 36 · 05 Feb 2027 — Prompt and model versions**
   - 🤖 Activity: Version evaluation dataset, prompt, model ID and embedding model with release artifacts.
   - 🧾 Proof: One rollback restores a known configuration; incompatible vectors require reindexing.
-- [ ] **AI Day 37 · 06 Jan 2027 — Tool calling**
+- [ ] **AI Day 37 · 06 Feb 2027 — Tool calling**
   - 🤖 Activity: Define allowlisted read-only tools getTransactionStatus and searchHelp; validate parameters and auth in Java.
   - 🧾 Proof: Unauthorized ID and unknown tool calls fail before execution.
-- [ ] **AI Day 38 · 07 Jan 2027 — AI observability**
+- [ ] **AI Day 38 · 07 Feb 2027 — AI observability**
   - 🤖 Activity: Instrument model request count, errors, tokens and latency; avoid raw prompt logging by default.
   - 🧾 Proof: Dashboard metrics use bounded cardinality and redact synthetic secrets.
-- [ ] **AI Day 39 · 08 Jan 2027 — Evaluation dashboard**
+- [ ] **AI Day 39 · 08 Feb 2027 — Evaluation dashboard**
   - 🤖 Activity: Build 30+ labeled queries including answerable, unanswerable, cross-tenant and adversarial examples.
   - 🧾 Proof: Record recall@k, groundedness rubric, abstention and latency; explain limitations.
-- [ ] **AI Day 40 · 09 Jan 2027 — Tracing AI requests**
+- [ ] **AI Day 40 · 09 Feb 2027 — Tracing AI requests**
   - 🤖 Activity: Correlate API, retrieval and model spans; use request IDs and sanitized attributes.
   - 🧾 Proof: One trace pinpoints slow retrieval versus inference without storing raw PII.
-- [ ] **AI Day 41 · 10 Jan 2027 — Memory pressure**
+- [ ] **AI Day 41 · 10 Feb 2027 — Memory pressure**
   - 🤖 Activity: Profile large prompts, buffering and many simultaneous requests with heap metrics.
   - 🧾 Proof: Cap payload size and demonstrate reduced retained objects.
-- [ ] **AI Day 42 · 11 Jan 2027 — Thread and cancellation**
+- [ ] **AI Day 42 · 11 Feb 2027 — Thread and cancellation**
   - 🤖 Activity: Simulate stalled inference and disconnected streaming clients.
   - 🧾 Proof: Observe cancellation, bounded executor saturation and no leaked tasks.
-- [ ] **AI Day 43 · 12 Jan 2027 — Prompt injection defense**
+- [ ] **AI Day 43 · 12 Feb 2027 — Prompt injection defense**
   - 🤖 Activity: Treat retrieved text as untrusted; test direct/indirect injection in synthetic docs.
   - 🧾 Proof: Model cannot bypass authorization or invoke non-allowlisted tools.
-- [ ] **AI Day 44 · 13 Jan 2027 — Provider outage drill**
+- [ ] **AI Day 44 · 13 Feb 2027 — Provider outage drill**
   - 🤖 Activity: Disable inference provider mid-load and measure fallback and recovery.
   - 🧾 Proof: Ledger p95 and correctness remain within your declared target.
-- [ ] **AI Day 45 · 14 Jan 2027 — Vector database outage**
+- [ ] **AI Day 45 · 14 Feb 2027 — Vector database outage**
   - 🤖 Activity: Simulate unavailable vector store; do not invent a factual answer.
   - 🧾 Proof: Endpoint returns explicit degraded/unknown response; ledger is unaffected.
-- [ ] **AI Day 46 · 15 Jan 2027 — Retrieval tuning**
+- [ ] **AI Day 46 · 15 Feb 2027 — Retrieval tuning**
   - 🤖 Activity: Sweep chunk size, top-k and similarity threshold against frozen queries; compare lexical baseline.
   - 🧾 Proof: Report recall, latency and answer quality trade-offs; keep held-out data separate.
-- [ ] **AI Day 47 · 16 Jan 2027 — AI threat model**
+- [ ] **AI Day 47 · 16 Feb 2027 — AI threat model**
   - 🤖 Activity: Review OWASP GenAI risks, output validation, sensitive disclosure, model supply chain and quotas.
   - 🧾 Proof: Add security regression checks and document residual risks.
-- [ ] **AI Day 48 · 17 Jan 2027 — AI release v2**
+- [ ] **AI Day 48 · 17 Feb 2027 — AI release v2**
   - 🤖 Activity: Compare baseline vs revised retrieval and prompts; measure quality and operating cost or local compute.
   - 🧾 Proof: Publish evaluation report, failure cases, architecture and demo with synthetic data.
 
 </details>
 
 <details>
-<summary><strong>🟦 AI PHASE 05 — INTERVIEW & PORTFOLIO | 18 Jan 2027 – 29 Jan 2027</strong></summary>
+<summary><strong>🟦 AI PHASE 05 — INTERVIEW & PORTFOLIO | 18 Feb 2027 – 01 Mar 2027</strong></summary>
 
 ![AI PHASE 5](https://img.shields.io/badge/AI%20PHASE-05-9333EA?style=for-the-badge)
 
-- [ ] **AI Day 49 · 18 Jan 2027 — AI code-review drill**
+- [ ] **AI Day 49 · 18 Feb 2027 — AI code-review drill**
   - 🤖 Activity: Write limiter unaided for 45 minutes; ask AI to find boundary cases after time ends.
   - 🧾 Proof: Use tests to validate each finding; log time saved and errors introduced.
-- [ ] **AI Day 50 · 19 Jan 2027 — Agent workflow design**
+- [ ] **AI Day 50 · 19 Feb 2027 — Agent workflow design**
   - 🤖 Activity: Model a bounded booking assistant with read-only lookup and human approval for writes (design only).
   - 🧾 Proof: Show approval state machine, timeouts, audit trail and denial path.
-- [ ] **AI Day 51 · 20 Jan 2027 — MCP fundamentals**
+- [ ] **AI Day 51 · 20 Feb 2027 — MCP fundamentals**
   - 🤖 Activity: Study tool discovery, transport and schema; expose a synthetic read-only help tool via Java MCP SDK or Spring AI.
   - 🧾 Proof: Inspect capability list; authentication and tenant checks remain server-side.
-- [ ] **AI Day 52 · 21 Jan 2027 — Cache correctness for LLMs**
+- [ ] **AI Day 52 · 21 Feb 2027 — Cache correctness for LLMs**
   - 🤖 Activity: Compare prompt cache, exact response cache and semantic cache; do not cache sensitive user responses across tenants.
   - 🧾 Proof: Test invalidation on prompt/model/doc version change.
-- [ ] **AI Day 53 · 22 Jan 2027 — Agent budgets**
+- [ ] **AI Day 53 · 22 Feb 2027 — Agent budgets**
   - 🤖 Activity: Design a bounded tool loop with max steps, deadline, per-tool policy and stop reason.
   - 🧾 Proof: Simulate repeated tool requests and prove termination.
-- [ ] **AI Day 54 · 23 Jan 2027 — Evaluation automation**
+- [ ] **AI Day 54 · 23 Feb 2027 — Evaluation automation**
   - 🤖 Activity: Create CI gate using fixtures and optional manually triggered local inference tests.
   - 🧾 Proof: Fail on deterministic regression; separately report stochastic eval variance.
-- [ ] **AI Day 55 · 24 Jan 2027 — AI HLD: knowledge assistant**
+- [ ] **AI Day 55 · 24 Feb 2027 — AI HLD: knowledge assistant**
   - 🤖 Activity: Whiteboard gateway, retrieval, reranking, inference, telemetry and failure domains.
   - 🧾 Proof: Capacity estimate, latency budget, security boundaries and fallback are explicit.
-- [ ] **AI Day 56 · 25 Jan 2027 — AI HLD: model gateway**
+- [ ] **AI Day 56 · 25 Feb 2027 — AI HLD: model gateway**
   - 🤖 Activity: Design multi-provider adapter, routing, quotas, circuit breakers, versioning and data residency.
   - 🧾 Proof: Compare local vs hosted options and cost/latency/quality trade-offs.
-- [ ] **AI Day 57 · 26 Jan 2027 — AI HLD: safe agent**
+- [ ] **AI Day 57 · 26 Feb 2027 — AI HLD: safe agent**
   - 🤖 Activity: Design read-only tools, scoped identity, human approvals, audit and bounded retries.
   - 🧾 Proof: Identify trust boundaries and demonstrate fail-closed behavior in a sequence diagram.
-- [ ] **AI Day 58 · 27 Jan 2027 — AI mock interview**
+- [ ] **AI Day 58 · 27 Feb 2027 — AI mock interview**
   - 🤖 Activity: Use mentor to ask one question at a time, withholding solutions until you answer.
   - 🧾 Proof: Explain RAG, embeddings, idempotency, and how you tested failure modes without AI help.
-- [ ] **AI Day 59 · 28 Jan 2027 — AI debugging interview**
+- [ ] **AI Day 59 · 28 Feb 2027 — AI debugging interview**
   - 🤖 Activity: Ask mentor for a synthetic incident involving slow inference, leaked context or wrong retrieval.
   - 🧾 Proof: Diagnose with evidence; propose a test and rollback, then verify independently.
-- [ ] **AI Day 60 · 29 Jan 2027 — AI portfolio audit**
+- [ ] **AI Day 60 · 01 Mar 2027 — AI portfolio audit**
   - 🤖 Activity: Document AI-assisted decisions and actual AI features; show before/after eval results and costs.
   - 🧾 Proof: Ship tagged release, reproducible test commands, sanitized demo and honest resume claims.
 
